@@ -72,17 +72,84 @@ The Co-operative Bank plc is a UK high-street retail and commercial bank, headqu
 
 Everything profiled for The Co-operative Bank is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/co-operative-bank/](https://apis.io/providers/co-operative-bank/)** — or go straight to one of the APIs or properties below.
 
-### APIs (9)
+### APIs (76)
 
 - [The Co-operative Bank Account Information API (AIS)](https://apis.io/apis/co-operative-bank/account-information-api/) — OBIE Read/Write Account & Transaction Information (AISP) API for The Co-operative Bank and smile brands — account-access consents, accounts, balances,…
 - [The Co-operative Bank Payment Initiation API (PIS)](https://apis.io/apis/co-operative-bank/payment-initiation-api/) — OBIE Read/Write Payment Initiation (PISP) API for The Co-operative Bank and smile brands — domestic payments, domestic scheduled payments and domestic…
 - [The Co-operative Bank Confirmation of Funds API (CBPII)](https://apis.io/apis/co-operative-bank/confirmation-of-funds-api/) — OBIE Read/Write Confirmation of Funds (CBPII / Card-Based Payment Instrument) API — funds-confirmation consent and funds-confirmation checks for The…
-- [The Co-operative Bank ATM API](https://apis.io/apis/co-operative-bank/co-operative-bank-atm-api/) — Endpoint for getting ATM data
-- [The Co-operative Bank BCA API](https://apis.io/apis/co-operative-bank/co-operative-bank-bca-api/) — Endpoint for getting Business Current Account data
-- [The Co-operative Bank Branch API](https://apis.io/apis/co-operative-bank/co-operative-bank-branch-api/) — Endpoint for getting Branch data
-- [The Co-operative Bank CCC API](https://apis.io/apis/co-operative-bank/co-operative-bank-ccc-api/) — Endpoint for getting Commercial Credit Card data
-- [The Co-operative Bank PCA API](https://apis.io/apis/co-operative-bank/co-operative-bank-pca-api/) — Endpoint for getting Personal Current Account data
-- [The Co-operative Bank SME API](https://apis.io/apis/co-operative-bank/co-operative-bank-sme-api/) — Endpoint for getting Unsecured SME Loan data
+- [The Co-operative Bank Accessibility Agent API](https://apis.io/apis/co-operative-bank/co-operative-bank-accessibility-agent-api/) — Streaming a11y-fix agent proxy
+- [The Co-operative Bank Accessibility Checker API](https://apis.io/apis/co-operative-bank/co-operative-bank-accessibility-checker-api/) — Endpoints that perform operations related to validating accessibility in content.
+- [The Co-operative Bank Administration API](https://apis.io/apis/co-operative-bank/co-operative-bank-administration-api/) — System administration and management tools
+- [The Co-operative Bank AI API](https://apis.io/apis/co-operative-bank/co-operative-bank-ai-api/) — AI-powered content generation and analysis endpoints
+- [The Co-operative Bank Announcements API](https://apis.io/apis/co-operative-bank/co-operative-bank-announcements-api/) — System announcements and notifications
+- [The Co-operative Bank API Token API](https://apis.io/apis/co-operative-bank/co-operative-bank-api-token-api/) — API token management and authentication
+- [The Co-operative Bank Apps API](https://apis.io/apis/co-operative-bank/co-operative-bank-apps-api/) — Third-party application integration and configuration
+- [The Co-operative Bank Authentication API](https://apis.io/apis/co-operative-bank/co-operative-bank-authentication-api/) — The Authentication API from The Co-operative Bank — 6 operation(s) for authentication.
+- [The Co-operative Bank Browser Tree API](https://apis.io/apis/co-operative-bank/co-operative-bank-browser-tree-api/) — File and folder browser tree operations
+- [The Co-operative Bank Bulk Upload API](https://apis.io/apis/co-operative-bank/co-operative-bank-bulk-upload-api/) — Creating several assets in one background run
+- [The Co-operative Bank Bundle API](https://apis.io/apis/co-operative-bank/co-operative-bank-bundle-api/) — Content bundle management and deployment
+- [The Co-operative Bank Cache Management API](https://apis.io/apis/co-operative-bank/co-operative-bank-cache-management-api/) — Cache provider management and operations
+- [The Co-operative Bank Categories API](https://apis.io/apis/co-operative-bank/co-operative-bank-categories-api/) — Content categorization and taxonomy
+- [The Co-operative Bank Cluster Management API](https://apis.io/apis/co-operative-bank/co-operative-bank-cluster-management-api/) — Cluster nodes and distributed system management
+- [The Co-operative Bank Containers API](https://apis.io/apis/co-operative-bank/co-operative-bank-containers-api/) — Endpoints for managing Container objects and their content
+- [The Co-operative Bank Content Analytics API](https://apis.io/apis/co-operative-bank/co-operative-bank-content-analytics-api/) — Proxy endpoints that forward analytics requests to the dot-ca-event-manager service.
+- [The Co-operative Bank Content API](https://apis.io/apis/co-operative-bank/co-operative-bank-content-api/) — Endpoints for managing content and contentlets - the core data objects in dotCMS
+- [The Co-operative Bank Content Delivery API](https://apis.io/apis/co-operative-bank/co-operative-bank-content-delivery-api/) — Content retrieval and manipulation endpoints
+- [The Co-operative Bank Content Import API](https://apis.io/apis/co-operative-bank/co-operative-bank-content-import-api/) — The Content Import API from The Co-operative Bank — 11 operation(s) for content import.
+- [The Co-operative Bank Content Report API](https://apis.io/apis/co-operative-bank/co-operative-bank-content-report-api/) — Content reporting and analytics
+- [The Co-operative Bank Content Type API](https://apis.io/apis/co-operative-bank/co-operative-bank-content-type-api/) — Content type definitions and schema management
+- [The Co-operative Bank Content Type Field API](https://apis.io/apis/co-operative-bank/co-operative-bank-content-type-field-api/) — Content type field definitions and configuration
+- [The Co-operative Bank Data Integrity API](https://apis.io/apis/co-operative-bank/co-operative-bank-data-integrity-api/) — Data integrity checking and conflict resolution
+- [The Co-operative Bank Dot Auth API](https://apis.io/apis/co-operative-bank/co-operative-bank-dotauth-api/) — OAuth/OIDC and SAML authentication: per-site configuration (SYSTEM_HOST is the global default) and headless OIDC token exchange
+- [The Co-operative Bank Elasticsearch Content Search API](https://apis.io/apis/co-operative-bank/co-operative-bank-elasticsearch-content-search-api/) — Backend Elasticsearch search endpoints for portlet context
+- [The Co-operative Bank Environment API](https://apis.io/apis/co-operative-bank/co-operative-bank-environment-api/) — Publishing environment management and configuration
+- [The Co-operative Bank Experiment API](https://apis.io/apis/co-operative-bank/co-operative-bank-experiment-api/) — The Experiment API from The Co-operative Bank — 15 operation(s) for experiment.
+- [The Co-operative Bank File Assets API](https://apis.io/apis/co-operative-bank/co-operative-bank-file-assets-api/) — File asset management and download operations
+- [The Co-operative Bank Folders API](https://apis.io/apis/co-operative-bank/co-operative-bank-folders-api/) — Endpoints for managing folder structure and organization
+- [The Co-operative Bank Forms API](https://apis.io/apis/co-operative-bank/co-operative-bank-forms-api/) — Form management and processing
+- [The Co-operative Bank Get Pages Content Types API](https://apis.io/apis/co-operative-bank/co-operative-bank-getpagescontenttypes-api/) — Returns the content types valid for a page based on the container/types on the layout
+- [The Co-operative Bank Health API](https://apis.io/apis/co-operative-bank/co-operative-bank-health-api/) — Health management and monitoring endpoints for administrative dashboards
+- [The Co-operative Bank Internationalization API](https://apis.io/apis/co-operative-bank/co-operative-bank-internationalization-api/) — Language management and localization
+- [The Co-operative Bank JavaScript API](https://apis.io/apis/co-operative-bank/co-operative-bank-javascript-api/) — JavaScript execution and server-side scripting
+- [The Co-operative Bank Job Queue API](https://apis.io/apis/co-operative-bank/co-operative-bank-job-queue-api/) — Endpoints for managing background jobs and job queues
+- [The Co-operative Bank Language API](https://apis.io/apis/co-operative-bank/co-operative-bank-language-api/) — Language configuration and management
+- [The Co-operative Bank Layout API](https://apis.io/apis/co-operative-bank/co-operative-bank-layout-api/) — The Layout API from The Co-operative Bank — 1 operation(s) for layout.
+- [The Co-operative Bank License API](https://apis.io/apis/co-operative-bank/co-operative-bank-license-api/) — License management and validation
+- [The Co-operative Bank Maintenance API](https://apis.io/apis/co-operative-bank/co-operative-bank-maintenance-api/) — System maintenance and administration operations
+- [The Co-operative Bank Navigation API](https://apis.io/apis/co-operative-bank/co-operative-bank-navigation-api/) — Site navigation tree endpoints
+- [The Co-operative Bank Notifications API](https://apis.io/apis/co-operative-bank/co-operative-bank-notifications-api/) — User notifications and alerts management
+- [The Co-operative Bank OSGi Plugins API](https://apis.io/apis/co-operative-bank/co-operative-bank-osgi-plugins-api/) — OSGi plugin management and dynamic deployment
+- [The Co-operative Bank Page API](https://apis.io/apis/co-operative-bank/co-operative-bank-page-api/) — Page rendering, layout management, and content operations
+- [The Co-operative Bank Permissions API](https://apis.io/apis/co-operative-bank/co-operative-bank-permissions-api/) — Permission management and access control
+- [The Co-operative Bank Personalization API](https://apis.io/apis/co-operative-bank/co-operative-bank-personalization-api/) — Content personalization and persona management
+- [The Co-operative Bank Personas API](https://apis.io/apis/co-operative-bank/co-operative-bank-personas-api/) — Content persona management and targeting
+- [The Co-operative Bank Portlets API](https://apis.io/apis/co-operative-bank/co-operative-bank-portlets-api/) — Portlet management and administration
+- [The Co-operative Bank Publishing API](https://apis.io/apis/co-operative-bank/co-operative-bank-publishing-api/) — Push publishing job management endpoints
+- [The Co-operative Bank Relationships API](https://apis.io/apis/co-operative-bank/co-operative-bank-relationships-api/) — Content relationship management
+- [The Co-operative Bank Roles API](https://apis.io/apis/co-operative-bank/co-operative-bank-roles-api/) — User role and permission management
+- [The Co-operative Bank Rules Engine API](https://apis.io/apis/co-operative-bank/co-operative-bank-rules-engine-api/) — Business rules and conditional logic management
+- [The Co-operative Bank SAML Authentication API](https://apis.io/apis/co-operative-bank/co-operative-bank-saml-authentication-api/) — SAML SSO authentication and integration
+- [The Co-operative Bank Search Index API](https://apis.io/apis/co-operative-bank/co-operative-bank-search-index-api/) — Elasticsearch index management and operations
+- [The Co-operative Bank Site API](https://apis.io/apis/co-operative-bank/co-operative-bank-site-api/) — Site management, lifecycle, and configuration endpoints
+- [The Co-operative Bank System API](https://apis.io/apis/co-operative-bank/co-operative-bank-system-api/) — System-level operations and Redis management
+- [The Co-operative Bank System Configuration API](https://apis.io/apis/co-operative-bank/co-operative-bank-system-configuration-api/) — System configuration and company settings
+- [The Co-operative Bank System Logging API](https://apis.io/apis/co-operative-bank/co-operative-bank-system-logging-api/) — System logging configuration and management
+- [The Co-operative Bank System Monitoring API](https://apis.io/apis/co-operative-bank/co-operative-bank-system-monitoring-api/) — System monitoring and health checks
+- [The Co-operative Bank System Storage API](https://apis.io/apis/co-operative-bank/co-operative-bank-system-storage-api/) — Storage providers and data replication management
+- [The Co-operative Bank Tag (v1) API](https://apis.io/apis/co-operative-bank/co-operative-bank-tag-v1-api/) — Legacy tag management endpoints (deprecated - use v2 TagResource instead)
+- [The Co-operative Bank Tags API](https://apis.io/apis/co-operative-bank/co-operative-bank-tags-api/) — Content tagging and labeling
+- [The Co-operative Bank Tail Log API](https://apis.io/apis/co-operative-bank/co-operative-bank-taillog-api/) — Server log file monitoring and real-time viewing
+- [The Co-operative Bank Template API](https://apis.io/apis/co-operative-bank/co-operative-bank-template-api/) — Template CRUD, publish, archive, and layout management endpoints
+- [The Co-operative Bank Templates API](https://apis.io/apis/co-operative-bank/co-operative-bank-templates-api/) — Template design and management
+- [The Co-operative Bank Temporary Files API](https://apis.io/apis/co-operative-bank/co-operative-bank-temporary-files-api/) — Temporary file upload and management for content creation
+- [The Co-operative Bank Test Resource API](https://apis.io/apis/co-operative-bank/co-operative-bank-testresource-api/) — The TestResource API from The Co-operative Bank — 2 operation(s) for testresource.
+- [The Co-operative Bank Theme API](https://apis.io/apis/co-operative-bank/co-operative-bank-theme-api/) — Theme browsing and management
+- [The Co-operative Bank Usage API](https://apis.io/apis/co-operative-bank/co-operative-bank-usage-api/) — Provides business intelligence metrics for dashboard usage
+- [The Co-operative Bank Users API](https://apis.io/apis/co-operative-bank/co-operative-bank-users-api/) — User account management and administration
+- [The Co-operative Bank Variants API](https://apis.io/apis/co-operative-bank/co-operative-bank-variants-api/) — Endpoints for managing content variants
+- [The Co-operative Bank Web Assets API](https://apis.io/apis/co-operative-bank/co-operative-bank-web-assets-api/) — Web asset management and operations
+- [The Co-operative Bank Widgets API](https://apis.io/apis/co-operative-bank/co-operative-bank-widgets-api/) — Widget development and rendering
+- [The Co-operative Bank Workflow API](https://apis.io/apis/co-operative-bank/co-operative-bank-workflow-api/) — Endpoints that perform operations related to workflows.
 
 ### Published properties
 
@@ -92,7 +159,44 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Co Operative Bank Agentic Access](https://apis.io/agentic-access/co-operative-bank/co-operative-bank-agentic-access/)
+- [The Co-operative Bank Agentic Access](https://apis.io/agentic-access/co-operative-bank/co-operative-bank-agentic-access/)
+
+#### JSON Schema (166)
+
+The data models the API reads and writes.
+
+- [A11yAgentFixForm](https://apis.io/schemas/co-operative-bank/co-operative-bank-a11y-agent-fix-form/)
+- [A11yAgentStopForm](https://apis.io/schemas/co-operative-bank/co-operative-bank-a11y-agent-stop-form/)
+- [AddAssetsToBundleForm](https://apis.io/schemas/co-operative-bank/co-operative-bank-add-assets-to-bundle-form/)
+- [AddVariantForm](https://apis.io/schemas/co-operative-bank/co-operative-bank-add-variant-form/)
+- [ApiTokenForm](https://apis.io/schemas/co-operative-bank/co-operative-bank-api-token-form/)
+- [AssetsRequestForm](https://apis.io/schemas/co-operative-bank/co-operative-bank-assets-request-form/)
+- [BrowserQueryForm](https://apis.io/schemas/co-operative-bank/co-operative-bank-browser-query-form/)
+- [CategoryImportFormSchema](https://apis.io/schemas/co-operative-bank/co-operative-bank-category-import-form-schema/)
+- [ChangeLoggerForm](https://apis.io/schemas/co-operative-bank/co-operative-bank-change-logger-form/)
+- [ChatCompletionRequestView](https://apis.io/schemas/co-operative-bank/co-operative-bank-chat-completion-request-view/)
+- [ChatCompletionView](https://apis.io/schemas/co-operative-bank/co-operative-bank-chat-completion-view/)
+- [CompanyAuthTypeForm](https://apis.io/schemas/co-operative-bank/co-operative-bank-company-auth-type-form/)
+- [CompanyBasicInfoForm](https://apis.io/schemas/co-operative-bank/co-operative-bank-company-basic-info-form/)
+- [CompanyLocaleForm](https://apis.io/schemas/co-operative-bank/co-operative-bank-company-locale-form/)
+- [CompletionsForm](https://apis.io/schemas/co-operative-bank/co-operative-bank-completions-form/)
+- [ContainerForm](https://apis.io/schemas/co-operative-bank/co-operative-bank-container-form/)
+- [ContentImportParamsSchema](https://apis.io/schemas/co-operative-bank/co-operative-bank-content-import-params-schema/)
+- [ContentReportView](https://apis.io/schemas/co-operative-bank/co-operative-bank-content-report-view/)
+- [ContentSearchForm](https://apis.io/schemas/co-operative-bank/co-operative-bank-content-search-form/)
+- [ContentTypeFieldView](https://apis.io/schemas/co-operative-bank/co-operative-bank-content-type-field-view/)
+- [ContentTypeRequestView](https://apis.io/schemas/co-operative-bank/co-operative-bank-content-type-request-view/)
+- [ContentWithStylesForm](https://apis.io/schemas/co-operative-bank/co-operative-bank-content-with-styles-form/)
+- [DeleteBundlesByIdentifierForm](https://apis.io/schemas/co-operative-bank/co-operative-bank-delete-bundles-by-identifier-form/)
+- [DeleteContentletsForm](https://apis.io/schemas/co-operative-bank/co-operative-bank-delete-contentlets-form/)
+- [DeleteForm](https://apis.io/schemas/co-operative-bank/co-operative-bank-delete-form/)
+- …and 141 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Co Operative Bank Context](https://apis.io/jsonld/co-operative-bank/co-operative-bank-context/)
 
 #### Collections (1)
 
@@ -104,21 +208,27 @@ Postman and Open Collection request collections.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Co Operative Bank Open Data Overlay](https://apis.io/overlays/co-operative-bank/co-operative-bank-open-data-overlay/)
+- [The Co-operative Bank Open Data Overlay](https://apis.io/overlays/co-operative-bank/co-operative-bank-open-data-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [The Co-operative Bank API Rules](https://apis.io/rules/co-operative-bank/co-operative-bank-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Co Operative Bank Authentication](https://apis.io/security/co-operative-bank/co-operative-bank-authentication/)
-- [Co Operative Bank Domain Security](https://apis.io/security/co-operative-bank/co-operative-bank-domain-security/)
-- [Co Operative Bank Vulnerability Disclosure](https://apis.io/security/co-operative-bank/co-operative-bank-vulnerability-disclosure/)
+- [The Co-operative Bank Authentication](https://apis.io/security/co-operative-bank/co-operative-bank-authentication/)
+- [The Co-operative Bank Domain Security](https://apis.io/security/co-operative-bank/co-operative-bank-domain-security/)
+- [The Co-operative Bank Vulnerability Disclosure](https://apis.io/security/co-operative-bank/co-operative-bank-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Co Operative Bank Scopes](https://apis.io/scopes/co-operative-bank/co-operative-bank-scopes/)
+- [The Co-operative Bank Scopes](https://apis.io/scopes/co-operative-bank/co-operative-bank-scopes/)
 
 ## Where to find this API
 
@@ -130,32 +240,33 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Sign up](https://www.developer.co-operativebank.co.uk/get-started/)
 - [Support](https://www.developer.co-operativebank.co.uk/help-and-support/frequently-asked-questions/)
 - [Security](https://www.co-operativebank.co.uk/help-and-support/fraud-and-security/responsible-security-disclosure/)
+- [Terms of service](https://www.co-operativebank.co.uk/help-and-support/statements/terms-abbreviations/)
 - [Privacy policy](https://www.developer.co-operativebank.co.uk/help-and-support/privacy-cookie-policies/)
 - [Status](https://www.developer.co-operativebank.co.uk/help-and-support/service-status/)
 
 ## API Evangelist rating
 
-**Kin Score 43.1** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 52.4** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 37.1 |
-| Contract governance | 18.2 |
-| Operational transparency | 26.3 |
+| Contract quality | 46.5 |
+| Contract governance | 31.8 |
+| Operational transparency | 23.8 |
 | Developer ergonomics | 61.9 |
-| Access clarity | 23.7 |
+| Access clarity | 19.1 |
 
-**Agent readiness 30.1** — agent-ready
+**Agent readiness 30.3** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | na |
+| Reversibility Documented | documented (partial credit) |
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
-| Idempotency | na |
+| Idempotency | documented (partial credit) |
 | Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | — |
@@ -164,13 +275,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | na |
+| Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 45.7** — Banking & Open Finance
 
