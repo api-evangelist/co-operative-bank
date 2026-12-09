@@ -161,7 +161,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [The Co-operative Bank Agentic Access](https://apis.io/agentic-access/co-operative-bank/co-operative-bank-agentic-access/)
 
-#### JSON Schema (166)
+#### JSON Schema (171)
 
 The data models the API reads and writes.
 
@@ -190,7 +190,7 @@ The data models the API reads and writes.
 - [DeleteBundlesByIdentifierForm](https://apis.io/schemas/co-operative-bank/co-operative-bank-delete-bundles-by-identifier-form/)
 - [DeleteContentletsForm](https://apis.io/schemas/co-operative-bank/co-operative-bank-delete-contentlets-form/)
 - [DeleteForm](https://apis.io/schemas/co-operative-bank/co-operative-bank-delete-form/)
-- …and 141 more published on APIs.io
+- …and 146 more published on APIs.io
 
 #### JSON-LD (1)
 
